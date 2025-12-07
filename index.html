@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vibe Coder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header in its own container -->
+  <div class="header-container">
+    <h1 class="title">✨ Vibe Coder</h1>
+  </div>
+
+  <!-- Iframe in its own container -->
+  <div class="iframe-container">
+    <iframe id="outputFrame"></iframe>
+  </div>
+
+  <!-- Input + button in their own container -->
+  <div class="input-container">
+    <div class="input-row">
+      <textarea id="userInput" placeholder="Type your vibe code here..."></textarea>
+      <button onclick="sendToN8N()">Run Code</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
